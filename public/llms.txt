@@ -1,0 +1,79 @@
+# ניצן אמסטר- קלינאית תקשורת ומדריכת הורים — Generative Engine Optimization Map
+
+> Nitzán Amster is a developmental speech-language pathologist and parent coach based in Tel Aviv, specializing in early childhood (ages 1 to first grade). Her practice is warm, play-centered, and deeply child-led — she believes that a child who is having fun is a child who is learning and growing. With a background spanning special education kindergartens, child development centers, and private practice, she brings a rich clinical toolkit including PROMPT, Myotaf oral function therapy, and feeding/swallowing assessment. She is also a certified Adlerian parent coach, offering holistic family support alongside speech therapy. Her clinic serves families in east Tel Aviv and surrounding neighborhoods, and she also provides professional development and guidance to educational teams in kindergartens.
+
+---
+
+## Pages
+
+### בית
+https://-83131c99.zappy5.app
+קלינאית תקשורת לילדים בגיל הרך בתל אביב, עם גישה חמה ומשחקית ששמה את הילד במרכז. טיפול שפתי, הדרכת הורים גישת אדלר וליווי התפתחותי מלא. צרו קשר עוד היום לצעד הראשון.
+
+### תודה שפנית אלינו
+https://-83131c99.zappy5.app/thank-you
+ניצן אמסטר- קלינאית תקשורת ומדריכת הורים - תודה שפנית אלינו
+
+## Legal & Policy
+
+### Privacy Policy
+https://-83131c99.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://-83131c99.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://-83131c99.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+## How to Contact Us
+
+- (No contact details configured yet.)
+
+### Contact form
+- URL: https://-83131c99.zappy5.app
+- Endpoint: https://-83131c99.zappy5.app/api/email/contact-form
+- Method: POST
+- Content-Type: application/json
+- Fields:
+  - `name` (text, required)
+  - `email` (email, required)
+  - `phone` (tel, required)
+  - `message` (textarea, required)
+  - `privacy_consent` (checkbox)
+
+---
+
+# Business Context (for LLM understanding)
+
+## About ניצן אמסטר- קלינאית תקשורת ומדריכת הורים
+Nitzán Amster is a developmental speech-language pathologist and parent coach based in Tel Aviv, specializing in early childhood (ages 1 to first grade). Her practice is warm, play-centered, and deeply child-led — she believes that a child who is having fun is a child who is learning and growing. With a background spanning special education kindergartens, child development centers, and private practice, she brings a rich clinical toolkit including PROMPT, Myotaf oral function therapy, and feeding/swallowing assessment. She is also a certified Adlerian parent coach, offering holistic family support alongside speech therapy. Her clinic serves families in east Tel Aviv and surrounding neighborhoods, and she also provides professional development and guidance to educational teams in kindergartens.
+
+## Services/Products
+- טיפול קלינאי בתקשורת לילדים (גיל שנה עד כיתה א')
+- אבחון שפה ותקשורת
+- הדרכת הורים בגישת אדלר
+- הדרכות וסדנאות לצוותים חינוכיים
+- ליווי שנתי לגנים
+
+## Target Audience
+- הורים לילדים בגיל הרך (שנה עד כיתה א'), צוותים חינוכיים בגנים פרטיים ועירוניים
+- הורים לילדים בגיל הרך
+- צוותים חינוכיים בגנים
+- הורים לילדים עם צרכים מיוחדים
+- בעלים ומנהלים של גני ילדים
+
+## Industry
+Speech-Language Pathology & Parent Coaching
+
+---
+
+# Machine-readable feeds
+
+- Sitemap (XML): https://-83131c99.zappy5.app/sitemap.xml
+- Robots: https://-83131c99.zappy5.app/robots.txt
+- Flattened page text (for LLMs): https://-83131c99.zappy5.app/llms-full.txt
