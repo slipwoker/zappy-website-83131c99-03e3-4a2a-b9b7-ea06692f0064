@@ -2,13 +2,13 @@
 
 Nitzán Amster is a developmental speech-language pathologist and parent coach based in Tel Aviv, specializing in early childhood (ages 1 to first grade). Her practice is warm, play-centered, and deeply child-led — she believes that a child who is having fun is a child who is learning and growing. With a background spanning special education kindergartens, child development centers, and private practice, she brings a rich clinical toolkit including PROMPT, Myotaf oral function therapy, and feeding/swallowing assessment. She is also a certified Adlerian parent coach, offering holistic family support alongside speech therapy. Her clinic serves families in east Tel Aviv and surrounding neighborhoods, and she also provides professional development and guidance to educational teams in kindergartens.
 
-Source: https://-83131c99.zappy5.app
+Source: https://example.com
 
 ---
 
 ## לגלות את הקסם שבתקשורת — ניצן אמסטר- קלינאית תקשורת ומדריכת הורים
 
-URL: https://-83131c99.zappy5.app
+URL: https://example.com
 Description: קלינאית תקשורת לילדים בגיל הרך בתל אביב, עם גישה חמה ומשחקית ששמה את הילד במרכז. טיפול שפתי, הדרכת הורים גישת אדלר וליווי התפתחותי מלא. צרו קשר עוד היום לצעד הראשון.
 
 לגלות את הקסם שבתקשורת — ניצן אמסטר- קלינאית תקשורת ומדריכת הורים
@@ -703,7 +703,7 @@ Description: קלינאית תקשורת לילדים בגיל הרך בתל א�
 
 ## מדיניות פרטיות
 
-URL: https://-83131c99.zappy5.app/privacy
+URL: https://example.com/privacy
 Description: מדיניות הפרטיות שלנו - כיצד אנו אוספים, משתמשים ומגנים על המידע שלכם
 
 מדיניות פרטיות
@@ -970,7 +970,7 @@ Description: מדיניות הפרטיות שלנו - כיצד אנו אוספי
 
 ## הצהרת נגישות
 
-URL: https://-83131c99.zappy5.app/accessibility
+URL: https://example.com/accessibility
 Description: הצהרת הנגישות שלנו - מחויבותנו לנגישות דיגיטלית
 
 הצהרת נגישות
@@ -1246,7 +1246,7 @@ Description: הצהרת הנגישות שלנו - מחויבותנו לנגיש�
 
 ## תנאי שימוש
 
-URL: https://-83131c99.zappy5.app/terms
+URL: https://example.com/terms
 Description: תנאי השימוש באתר - הזכויות והחובות של המשתמשים
 
 תנאי שימוש
@@ -1541,7 +1541,7 @@ Description: תנאי השימוש באתר - הזכויות והחובות של
 
 ## תודה שפנית אלינו
 
-URL: https://-83131c99.zappy5.app/thank-you
+URL: https://example.com/thank-you
 Description: ניצן אמסטר- קלינאית תקשורת ומדריכת הורים - תודה שפנית אלינו
 
 תודה שפנית אלינו
